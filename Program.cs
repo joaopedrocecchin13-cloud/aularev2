@@ -1,14 +1,8 @@
-﻿using System;
+﻿using orientacao;
 
-namespace orientacao
-{
-    class Program
-    {
-        static void Main()
-        {
-            Triangulo x, y;
-            x = new Triangulo();
-            y = new Triangulo();
+
+  Triangulo x = new Triangulo();
+  Triangulo y = new Triangulo();
 
             Console.WriteLine("Entre com as medidas do triângulo X:");
             x.A = double.Parse(Console.ReadLine());
@@ -34,6 +28,3 @@ namespace orientacao
             {
                 Console.WriteLine("Maior área: Y");
             }
-        }
-    }
-}

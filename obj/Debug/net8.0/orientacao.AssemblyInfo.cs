@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("orientacao")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+52813cd9870676ebd5815ec2ca2bf75816bc280f")]
 [assembly: System.Reflection.AssemblyProductAttribute("orientacao")]
 [assembly: System.Reflection.AssemblyTitleAttribute("orientacao")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
